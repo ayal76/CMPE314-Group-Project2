@@ -1,0 +1,16 @@
+﻿Task ID,Task Name,Duration (working days),Dependencies,Start (project day),Finish (project day),Primary Role,Notes
+P1,Project Scope and Requirements,3,-,1,3,Project Lead / Analyst,"Identify users, goals, functional and non-functional requirements."
+P2,User Stories and Use Cases,3,P1,4,6,Project Lead / Analyst,Define guest and administrator workflows.
+P3,System Architecture Design,3,P2,7,9,System Designer,Define application layers and main components.
+P4,Database Design,3,P2,7,9,Database Designer,"Design entities for users, rooms, reservations and room types."
+P5,UI/UX Wireframes,4,P2,7,10,UI/UX Designer,Sketch the guest and administrator interfaces.
+P6,Development Environment and Repository Setup,1,P1,4,4,Developer,"Prepare the project structure, tools and version control."
+P7,User Interface Implementation,7,"P5,P6",11,17,Frontend Developer,Build pages and reusable interface components.
+P8,User Authentication,4,"P3,P4,P6",10,13,Backend Developer,"Implement registration, login and role-aware access."
+P9,Room and Availability Management,5,"P4,P6",10,14,Backend Developer,Implement room data and availability queries.
+P10,Reservation Workflow,6,"P7,P8,P9",18,23,Full-Stack Developer,"Implement search, reservation creation and cancellation."
+P11,Administrator Functions,5,"P7,P8,P9",18,22,Full-Stack Developer,Build room and reservation administration features.
+P12,Integration and System Testing,5,"P10,P11",24,28,QA Tester,Test connected features and important user flows.
+P13,Bug Fixing and Refinement,3,P12,29,31,Developer,Resolve defects found during testing.
+P14,Documentation and User Guide,4,P1,4,7,Documentation,Prepare technical notes and a short user guide; update during development.
+P15,Final Review and Demonstration,1,"P13,P14",32,32,Project Lead,Prepare and demonstrate the completed project.

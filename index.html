@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lab 2 – Part 2 | Hotel Reservation System</title>
+<style>
+:root{--navy:#172554;--blue:#2563eb;--light:#eff6ff;--ink:#1f2937;--muted:#64748b}*{box-sizing:border-box}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;background:#f8fafc;color:var(--ink);line-height:1.6}
+header{background:var(--navy);color:white;padding:34px 20px}main{max-width:1100px;margin:28px auto;padding:0 18px}
+h1{margin:0 0 8px}h2{color:var(--navy);margin-top:0}.sub{color:#dbeafe}.card{background:white;border:1px solid #e2e8f0;border-radius:12px;padding:20px;margin:18px 0}
+img{width:100%;height:auto;border:1px solid #e2e8f0;border-radius:8px}a{color:var(--blue)}table{width:100%;border-collapse:collapse;font-size:14px}th,td{text-align:left;padding:9px;border-bottom:1px solid #e2e8f0;vertical-align:top}th{background:var(--light);color:var(--navy)}small,.muted{color:var(--muted)}
+</style></head><body>
+<header><h1>CMPE314 – Software Engineering</h1><div class="sub">Lab 2 · Part 2: Term Project Plan</div></header><main>
+<section class="card"><h2>Project: Hotel Reservation System</h2>
+<p>The Hotel Reservation System is a software project designed to help guests browse available rooms and manage reservations. It also provides administrator functions for managing room information and reservation records. The plan covers requirements, design, implementation, testing, documentation and final demonstration.</p></section>
+<section class="card"><h2>Project Gantt Chart</h2><img src="hotel-reservation-project-gantt.png" alt="Gantt chart for the Hotel Reservation System term project">
+<p><a href="hotel-reservation-project-schedule.csv">Download project schedule (CSV)</a></p><small>The chart uses working-day units. Tasks are positioned according to the dependencies listed in the schedule.</small></section>
+<section class="card"><h2>Project Tasks and Dependencies</h2><div style="overflow-x:auto"><table><thead><tr><th>ID</th><th>Task</th><th>Duration</th><th>Dependencies</th></tr></thead><tbody>
+<tr><td>P1</td><td>Project Scope and Requirements</td><td>3 working days</td><td>-</td></tr>
+<tr><td>P2</td><td>User Stories and Use Cases</td><td>3 working days</td><td>P1</td></tr>
+<tr><td>P3</td><td>System Architecture Design</td><td>3 working days</td><td>P2</td></tr>
+<tr><td>P4</td><td>Database Design</td><td>3 working days</td><td>P2</td></tr>
+<tr><td>P5</td><td>UI/UX Wireframes</td><td>4 working days</td><td>P2</td></tr>
+<tr><td>P6</td><td>Development Environment and Repository Setup</td><td>1 working days</td><td>P1</td></tr>
+<tr><td>P7</td><td>User Interface Implementation</td><td>7 working days</td><td>P5,P6</td></tr>
+<tr><td>P8</td><td>User Authentication</td><td>4 working days</td><td>P3,P4,P6</td></tr>
+<tr><td>P9</td><td>Room and Availability Management</td><td>5 working days</td><td>P4,P6</td></tr>
+<tr><td>P10</td><td>Reservation Workflow</td><td>6 working days</td><td>P7,P8,P9</td></tr>
+<tr><td>P11</td><td>Administrator Functions</td><td>5 working days</td><td>P7,P8,P9</td></tr>
+<tr><td>P12</td><td>Integration and System Testing</td><td>5 working days</td><td>P10,P11</td></tr>
+<tr><td>P13</td><td>Bug Fixing and Refinement</td><td>3 working days</td><td>P12</td></tr>
+<tr><td>P14</td><td>Documentation and User Guide</td><td>4 working days</td><td>P1</td></tr>
+<tr><td>P15</td><td>Final Review and Demonstration</td><td>1 working days</td><td>P13,P14</td></tr>
+</tbody></table></div></section>
+<section class="card"><h2>Roles</h2><p>This is an individual project plan. The student is responsible for coordinating the work and carrying out the development activities. The role labels in the schedule (analyst, designer, developer, tester and documentation) identify the type of work required; they do not represent additional team members.</p><ul><li><b>Project Lead / Analyst:</b> scope, requirements and coordination.</li><li><b>System and Database Designer:</b> architecture and data model.</li><li><b>Frontend / Backend / Full-Stack Developer:</b> interface, authentication, room availability and reservation features.</li><li><b>QA Tester:</b> integration and system testing.</li><li><b>Documentation:</b> technical notes and user guide.</li></ul></section>
+<section class="card"><h2>Planning Assumptions</h2><ul><li>Durations are estimates in working days, not calendar days.</li><li>Dependencies use finish-to-start logic: a task begins after its listed predecessor tasks finish.</li><li>Some work, such as documentation, can progress alongside development after requirements are understood.</li><li>Payment processing is outside this high-level plan unless it is later confirmed as a project requirement.</li><li>The schedule is a planning estimate and may be adjusted as implementation details become clearer.</li></ul></section>
+<p class="muted">Prepared for individual submission · CMPE314</p></main></body></html>
